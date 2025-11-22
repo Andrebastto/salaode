@@ -1,0 +1,42 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FFF5F8;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('hero-bg.jpg') center/cover;
+    height: 90vh;
+}
+
+.form-input {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.bg-primary {
+    background-color: #E83E8C;
+}
+
+.bg-secondary {
+    background-color: #6A0DAD;
+}
+
+.text-primary {
+    color: #E83E8C;
+}
+
+.text-secondary {
+    color: #6A0DAD;
+}
+
+.btn-primary {
+    background-color: #E83E8C;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #6A0DAD;
+}
